@@ -6,6 +6,7 @@ define('DB_SERVER', 'mysql-1f580c5c-dishawnsimeon8-083c.k.aivencloud.com');
 define('DB_USERNAME', 'avnadmin');
 define('DB_PASSWORD', 'AVNS_NBvLPqHpKe0_4CRjWPB');
 define('DB_NAME', 'defaultdb');
+define('DB_PORT', '15584');
  
 /* Attempt to connect to MySQL database */
 $link = mysqli_connect(DB_SERVER, DB_USERNAME, DB_PASSWORD, DB_NAME);
