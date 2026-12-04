@@ -6,17 +6,26 @@
     <title>Config</title>
 </head>
 <body>
-    <?php
-$servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "companydb";
+   <?php
+$host = "mysql-1f580c5c-dishawnsimeon8-083c.k.aivencloud.com";
+$user = "avnadmin";
+$password = "YOUR_AIVEN_PASSWORD";
+$database = "defaultdb";
+$port = 15584;
 
-$conn = mysqli_connect($servername, $username, $password, $dbname);
+$conn = mysqli_connect(
+    $host,
+    $user,
+    $password,
+    $database,
+    $port
+);
 
 if (!$conn) {
     die("Connection failed: " . mysqli_connect_error());
 }
+
+echo "Connected successfully!";
 ?>
 </body>
 </html>
